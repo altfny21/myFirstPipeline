@@ -1,0 +1,1 @@
+Demo of simple jenkins pipeline to verify wether DOCKER slave configuration is working as expected in AWS-EC2 instance.
