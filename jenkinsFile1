@@ -1,4 +1,3 @@
-#https://github.com/altfny21/
 pipeline {
     agent {
         docker {image 'node:16-alpine'}
